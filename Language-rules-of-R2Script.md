@@ -1,0 +1,65 @@
+## Structure
+A R2Script program should be composed with functions and var-statements.  
+The 'main' function will be the entry point of the program.So make sure that function 'main' exists.
+
+## Pre-Compilation
+`@include "file"` and `@import "file"` is supported.  
+The former is to combine with a file that contains r2script code while the latter is to combine with a raw asm file.  
+Once `@include` was put inside your program, you should not put the file in compilation args.
+
+## Statement
+One statement should be ended with semicolon ';'.
+#### Declaration and assignment
+```python
+var a,b=20;
+var c[5];#should be in function
+var d=[1,2,3];#the array would be initialized as a constant then its address be assigned to d
+```
+#### if-else if-else structure
+Just like C:
+```python
+if(...){}
+else if(...){}
+else if(...){}
+......
+else{}
+```
+
+#### while structure
+Just like C:
+```python
+while(...){}
+```
+
+#### return statement
+Just like C:
+```python
+return ...;
+```
+
+#### call statement
+Just like C:
+```python
+func(...);
+```
+
+#### do-while and for structure
+Not supported,not in plan.
+
+#### break and continue statement
+Still in progress.
+
+## Function
+```python
+function foo(arg...)
+{
+    body...
+}
+```
+example:
+```python
+function add(a,b)
+{
+    return a+b;
+}
+```
