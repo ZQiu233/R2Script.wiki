@@ -3,9 +3,9 @@ A R2Script program should be composed with functions and var-statements.
 The 'main' function will be the entry point of the program.So make sure that function 'main' exists.
 
 ## Pre-Compilation
-`@include "file"` and `@import "file"` is supported.  
+`#include "file"` and `#import "file"` is supported.  
 The former is to combine with a file that contains r2script code while the latter is to combine with a raw asm file.  
-Once `@include` was put inside your program, you should not put the file in compilation args.
+Once `#include` was put inside your program, you should not put the file in compilation args.
 
 ## Statement
 One statement should be ended with semicolon ';'.
