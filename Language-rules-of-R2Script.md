@@ -43,11 +43,15 @@ Just like C:
 func(...);
 ```
 
+#### break and continue statement
+Just like C:
+```javascript
+break;
+continue;
+```
+
 #### do-while and for structure
 Not supported,not in plan.
-
-#### break and continue statement
-Still in progress.
 
 ## Function
 ```javascript
