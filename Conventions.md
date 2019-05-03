@@ -1,5 +1,5 @@
 ## Name Convention
-A R2Script function will have a prefix "_rs_" after being compiled.  
+A R2Script function will have a prefix \_rs\_ after being compiled.  
 For example,"function foo()" would be compiled as "_rs_foo:".  
 Note that global variables has the same name convention as functions.So you're able to call a global variable too.  
 **You can't call a local.**
