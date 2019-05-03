@@ -8,7 +8,7 @@ R2Script is a programming language,which was designed for the virtual computer "
 
 ## How to use?
 The compiler accept files then produce single .asm file.Later the .asm file can be assembled by the assembler.  
-You can find the assembler here:https://github.com/LBPHacker/R216  
+You can find the assembler here:[R216](https://github.com/LBPHacker/R216)  
 For some reasons,such as the poor instruction set supported by "R2" and my poor programming skill,the asm code produced by the compiler would run slower than your expectation.
 
 ## About compilation
