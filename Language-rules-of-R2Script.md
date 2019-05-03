@@ -1,4 +1,9 @@
-## Structure
+* [Structure Of Program](https://github.com/ZQiu233/R2Script/wiki/Language-rules-of-R2Script/_edit#structure)
+* [Pre-Compilation](https://github.com/ZQiu233/R2Script/wiki/Language-rules-of-R2Script/_edit#pre-compilation)
+* [Statement](https://github.com/ZQiu233/R2Script/wiki/Language-rules-of-R2Script/_edit#statement)
+* [Function](https://github.com/ZQiu233/R2Script/wiki/Language-rules-of-R2Script/_edit#function)
+* [Operations](https://github.com/ZQiu233/R2Script/wiki/Language-rules-of-R2Script/_edit#operations)
+## Structure Of Program
 A R2Script program should be composed with functions and var-statements.  
 The 'main' function will be the entry point of the program.So make sure that function 'main' exists.
 
@@ -67,3 +72,14 @@ function add(a,b)
     return a+b;
 }
 ```
+
+## Operations
+Except constants combining,these operations are supported:  
+
+|operator|type|operator|type|operator|type|operator|type|
+|:------:|------|:------:|------|:------:|------|:------:|------|
+|+|add|-|sub|
+|&|bitwise and|\||bitwise or|^|bitwise xor|
+|&&|logical and|\|\||logical or|
+|==|equal|!=|not equal|
+|>|greater|>=|greater or equal|<|lower|<=|lower or equal|
