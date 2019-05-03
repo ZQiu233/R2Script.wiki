@@ -21,4 +21,5 @@ Perhaps I'll make a optimizer in it but it depends.
 
 # Content
 * [Language Rules](https://github.com/ZQiu233/R2Script/wiki/Language-rules-of-R2Script)
+* [Conventions](https://github.com/ZQiu233/R2Script/wiki/Conventions)
 * [Examples](https://github.com/ZQiu233/R2Script/wiki/R2Script-Examples)
