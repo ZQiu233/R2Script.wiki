@@ -1,8 +1,8 @@
-* [Structure Of Program](https://github.com/ZQiu233/R2Script/wiki/Language-rules-of-R2Script/_edit#structure)
-* [Pre-Compilation](https://github.com/ZQiu233/R2Script/wiki/Language-rules-of-R2Script/_edit#pre-compilation)
-* [Statement](https://github.com/ZQiu233/R2Script/wiki/Language-rules-of-R2Script/_edit#statement)
-* [Function](https://github.com/ZQiu233/R2Script/wiki/Language-rules-of-R2Script/_edit#function)
-* [Operations](https://github.com/ZQiu233/R2Script/wiki/Language-rules-of-R2Script/_edit#operations)
+* [Structure Of Program](https://github.com/ZQiu233/R2Script/wiki/Language-rules-of-R2Script/#structure)
+* [Pre-Compilation](https://github.com/ZQiu233/R2Script/wiki/Language-rules-of-R2Script/#pre-compilation)
+* [Statement](https://github.com/ZQiu233/R2Script/wiki/Language-rules-of-R2Script/#statement)
+* [Function](https://github.com/ZQiu233/R2Script/wiki/Language-rules-of-R2Script#function)
+* [Operations](https://github.com/ZQiu233/R2Script/wiki/Language-rules-of-R2Script/#operations)
 ## Structure Of Program
 A R2Script program should be composed with functions and var-statements.  
 The 'main' function will be the entry point of the program.So make sure that function 'main' exists.
