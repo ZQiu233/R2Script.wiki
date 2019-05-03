@@ -10,14 +10,14 @@ Once `#include` was put inside your program, you should not put the file in comp
 ## Statement
 One statement should be ended with semicolon ';'.
 #### Declaration and assignment
-```python
+```javascript
 var a,b=20;
-var c[5];#should be in function
-var d=[1,2,3];#the array would be initialized as a constant then its address be assigned to d
+var c[5];//should be in function
+var d=[1,2,3];//the array would be initialized as a constant then its address be assigned to d
 ```
 #### if-else if-else structure
 Just like C:
-```python
+```javascript
 if(...){}
 else if(...){}
 else if(...){}
@@ -27,19 +27,19 @@ else{}
 
 #### while structure
 Just like C:
-```python
+```javascript
 while(...){}
 ```
 
 #### return statement
 Just like C:
-```python
+```javascript
 return ...;
 ```
 
 #### call statement
 Just like C:
-```python
+```javascript
 func(...);
 ```
 
@@ -50,14 +50,14 @@ Not supported,not in plan.
 Still in progress.
 
 ## Function
-```python
+```javascript
 function foo(arg...)
 {
     body...
 }
 ```
 example:
-```python
+```javascript
 function add(a,b)
 {
     return a+b;
